@@ -1,0 +1,13 @@
+#contacts-container {
+    padding: var(--padding); 
+    display: flex;
+    justify-content: center;
+    height: 200px;
+}
+
+#contacts-container a {
+    font-size: var(--font-size);
+    color: var(--font-color);
+    text-decoration: none;
+    font-weight: bold;
+}

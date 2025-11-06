@@ -1,0 +1,14 @@
+#social-container {
+    padding-inline: var(--padding);
+    padding-block: 50px; 
+    display: flex;
+    justify-content: space-evenly;    
+    height: 100%;
+}
+
+@media (max-width: 1023px) {
+  #social-container{
+    padding-block: 20px;
+
+  }
+}

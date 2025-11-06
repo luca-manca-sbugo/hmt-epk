@@ -1,0 +1,15 @@
+:root{
+  --font-size: 20px;
+  --title-font-size: 35px;
+  --font-color: white;
+  --padding: 30px;
+}
+
+@media (max-width: 1023px) {
+  :root{
+    --font-size: 12px;
+    --padding: 10px;
+      --title-font-size: 25px;
+
+  }
+}

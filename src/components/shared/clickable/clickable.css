@@ -1,0 +1,26 @@
+.clickable_comp{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.clickable_comp p {
+    white-space: pre-line;
+    line-height: 30px;
+    text-align: center;
+}
+
+.clickable_comp .clickable_img, .clickable_comp .clickable_img.sm  {
+    width: 100px;
+    height: 100px;
+}
+
+.clickable_comp .clickable_img.md  {
+    width: 200px;
+    height: 200px;
+}
+
+.clickable_comp .clickable_img.lg  {
+    width: 300px;
+    height: 300px;
+}

@@ -1,0 +1,24 @@
+{
+    "options": [
+        {
+            "value": "Bio",
+            "url": "#bio"
+        },
+        {
+            "value": "Media",
+            "url": "#media"
+        },
+        {
+            "value": "Discography",
+            "url": "#discography"
+        },
+        {
+            "value": "Social",
+            "url": "#social"
+        },
+        {
+            "value": "Contacts",
+            "url": "#contacts"
+        }
+    ]
+}

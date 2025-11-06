@@ -1,0 +1,38 @@
+#header {
+    background: rgba(0, 0, 0, 0.9);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    position: sticky;
+    z-index: 1000;
+
+    /*Sizing*/
+    width: 100%;
+    height: 80px;
+}
+
+#header .header-option {
+    cursor: pointer;
+    padding: 1rem;
+    font-weight: bold;
+    font-size: var(--font-size);
+
+}
+
+#header .header-option:hover {
+    font-size: calc(var(--font-size) + 10px);
+}
+
+#header a {
+    text-decoration: none;
+    color: var(--font-color);
+}
+
+@media (max-width: 1023px) {
+
+    #header .header-option:hover {
+        font-size: var(--font-size)
+    }
+}

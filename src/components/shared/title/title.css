@@ -1,0 +1,8 @@
+.comp-title  {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: var(--title-font-size);
+    font-weight: bold;
+    padding-block: 0px;
+    margin-bottom: 0px;
+}

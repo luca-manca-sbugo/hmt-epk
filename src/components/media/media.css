@@ -1,0 +1,5 @@
+#media-container {
+    padding: var(--padding); 
+    display: flex;
+    justify-content: center;
+}

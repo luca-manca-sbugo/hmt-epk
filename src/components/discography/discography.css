@@ -1,0 +1,18 @@
+#discography-container {
+    padding: var(--padding);
+
+    display: flex;
+    justify-content: space-evenly;
+    height: 100%;
+    height: 100%;
+}
+
+#discography-container .clickable_comp p {
+    font-weight: bold;
+}
+
+@media (max-width: 1023px) {
+    #discography-container {
+        padding-top: 15px;
+    }
+}

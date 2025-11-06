@@ -1,0 +1,44 @@
+#container {
+    background: rgba(0, 0, 0, 0.9);
+    color: var(--font-color);
+    position: relative;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-bottom: 400px;
+    
+    /*Sizing*/
+    width: 100vw;
+    height: 100vh;
+}
+
+#container-bg {
+    background-image: url(/public/assets/LOGO_BANNER_2025.png);
+    background-size: cover;
+    opacity: 1;
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+}
+
+#container .animated {
+    animation-name: zoom-in;
+    animation-duration: 1s;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+}
+
+.clickable {
+    cursor: pointer;
+}
+
+
+
+@keyframes zoom-in {
+    0% {
+        transform: scale(0,0);
+    };
+    100% {
+        transform: scale(1,1);
+    };
+}

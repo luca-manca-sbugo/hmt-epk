@@ -1,0 +1,28 @@
+import { Bio } from '../bio/bio.tsx';
+import { Contacts } from '../contacts/contacts.tsx';
+import { Discography } from '../discography/discography.tsx';
+import { Header } from '../header/header.tsx';
+import { Media } from '../media/media.tsx';
+import { Social } from '../social/social.tsx';
+import './container.css';
+
+function Container() {
+    return (
+        <div id='container-bg'>
+            <div>
+                <Header />
+                <div id='container'>
+                    <Bio />
+                    <Media />
+                    <Discography />
+                    <Social />
+                    <Contacts />
+                </div>
+            </div>
+
+
+        </div>
+    )
+}
+
+export { Container };
