@@ -1,6 +1,7 @@
 import { Bio } from '../bio/bio.tsx';
 import { Contacts } from '../contacts/contacts.tsx';
 import { Discography } from '../discography/discography.tsx';
+import { Gigs } from '../gigs/gigs.tsx';
 import { Header } from '../header/header.tsx';
 import { Media } from '../media/media.tsx';
 import { Social } from '../social/social.tsx';
