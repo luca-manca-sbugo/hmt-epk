@@ -3,6 +3,7 @@ import './bio.css';
 import hmtBio from './bio.json';
 
 function Bio() {
+    const text: string = hmtBio['en'];
     return (
         <div id='bio' className="animated">
             <Title value='Bio' />
@@ -13,7 +14,7 @@ function Bio() {
                     id="bio-text"
                 >
                     <h1><b>HOLD ME TIGHT</b></h1>
-                    <p>{hmtBio.text}</p>
+                    <p dangerouslySetInnerHTML={{__html: text}}></p>
                 </div>
             </div>
 
