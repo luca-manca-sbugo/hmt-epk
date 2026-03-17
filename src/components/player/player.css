@@ -1,0 +1,8 @@
+#last-release-container {
+    padding: var(--padding);
+}
+#last-release-container-grid {
+    padding: var(--padding);
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
