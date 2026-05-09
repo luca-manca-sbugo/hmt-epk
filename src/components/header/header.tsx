@@ -1,13 +1,17 @@
 import './header.css';
 import optionsList from './header-options.json'
-import { useState } from 'react';
+import { useContext, useState } from 'react';
+import { LanguageContext } from '../../contexts/languageContext.tsx';
 
-function Header() {
-    const [lang, setLang] = useState("en") 
+function Header({onClick} : any) {
+    const langContext = useContext(LanguageContext);
+
+    const [lang, setLang] = useState(langContext) 
 
     const handleLanguageChange = (l: string) => {
+        onClick(l.toLowerCase());
         sessionStorage.setItem("lang", l.toLowerCase());
-        setLang(l)
+        setLang(l.toLowerCase())
     }
  
     return (
@@ -17,12 +21,12 @@ function Header() {
                     <p key="opt.value" className='header-option'>{opt.value}</p>
                 </a>
             )}
-            {/* <div>
+            <div hidden={true} id='language-select'>
                 <select value={lang} onChange={e => handleLanguageChange(e.target.value)}>
-                    <option>EN</option>
-                    <option>IT</option>
+                    <option value="en">EN</option>
+                    <option value="it">IT</option>
                 </select>
-            </div> */}
+            </div>
         </nav>
     )
 }

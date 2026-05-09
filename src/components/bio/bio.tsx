@@ -1,9 +1,13 @@
+import { useContext } from 'react';
 import { Title } from '../shared/title/title.tsx';
 import './bio.css';
 import hmtBio from './bio.json';
+import { LanguageContext } from '../../contexts/languageContext.tsx';
 
 function Bio() {
-    const text: string = hmtBio['en'];
+    const language:string= useContext(LanguageContext) ;
+
+    const text: string = hmtBio[language as "en"|"it"];
     return (
         <div id='bio' className="animated">
             <Title value='Bio' />

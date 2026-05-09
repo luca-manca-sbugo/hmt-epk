@@ -17,6 +17,10 @@
             "url": "#social"
         },
         {
+            "value": "Assets",
+            "url": "#assets"
+        },
+        {
             "value": "Contacts",
             "url": "#contacts"
         }

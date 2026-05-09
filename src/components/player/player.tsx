@@ -9,7 +9,7 @@ function Player() {
                 <div>
                     <iframe title="Last release"
                         style={{border: "0", width: "100%", height: "120px"}} 
-                        src="https://bandcamp.com/EmbeddedPlayer/track=3142417831/size=large/bgcol=333333/linkcol=0f91ff/tracklist=false/artwork=small/transparent=true/" seamless><a href="https://holdmetightband.bandcamp.com/track/weave">WEAVE by Hold Me Tight</a>
+                        src="https://bandcamp.com/EmbeddedPlayer/track=3754950705/size=large/bgcol=333333/linkcol=ffffff/tracklist=false/artwork=small/transparent=true/" seamless><a href="https://holdmetightband.bandcamp.com/track/no-turning-back">NO TURNING BACK by Hold Me Tight</a>
                     </iframe>
                 </div>
                 <div></div> 
