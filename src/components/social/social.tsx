@@ -13,7 +13,7 @@ function Social() {
         },
         {
             img: process.env.PUBLIC_URL + '/assets/instagram-logo.png',
-            url: 'https://www.instagram.com/hmt_hc/',
+            url: 'https://www.instagram.com/holdmetightband',
             description: 'Instagram'
         },
         {
