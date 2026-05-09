@@ -7,6 +7,7 @@
     color: white;
     position: sticky;
     z-index: 1000;
+    overflow-y: hidden !important;
 
     /*Sizing*/
     width: 100%;
@@ -30,9 +31,19 @@
     color: var(--font-color);
 }
 
-@media (max-width: 1023px) {
+@media (max-width < 768px) {
+    #header {
+        background-color: black;
+        overflow: auto;
+        height: 60px;
+        justify-content: flex-start;
+    }
 
     #header .header-option:hover {
         font-size: var(--font-size)
+    }
+
+    ::-webkit-scrollbar {
+        display: none;
     }
 }

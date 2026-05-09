@@ -1,6 +1,7 @@
 #discography-container {
     padding: var(--padding);
 
+    font-size: var(--font-size);
     display: flex;
     justify-content: space-evenly;
     height: 100%;
