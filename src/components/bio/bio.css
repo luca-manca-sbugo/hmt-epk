@@ -36,9 +36,9 @@
 #bio-img {
     background: url(./band.jpg);
     background-size: cover;
-    background-position: center;
     background-repeat: no-repeat;
-    width: 600px;
+    background-position-x: 57%;
+    width: 800px;
     height: 100%;
     margin-left: auto;
 }
