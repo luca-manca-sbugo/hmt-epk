@@ -24,6 +24,12 @@ function Discography() {
             url: 'https://holdmetightband.bandcamp.com/track/no-turning-back',
             description: 'NO TURNING BACK\nSINGLE (2026)',
             size: isMobile ? "sm": "lg"
+        },
+        {
+            img: process.env.PUBLIC_URL + '/assets/HOLD_ME_TIGHT-3kx3k.jpg',
+            url: 'https://holdmetightband.bandcamp.com/track/silence-before-rebirth-feat-desolated',
+            description: 'SILENCE BEFORE REBIRTH\nSINGLE (2026)',
+            size: isMobile ? "sm": "lg"
         }
     ]
 
